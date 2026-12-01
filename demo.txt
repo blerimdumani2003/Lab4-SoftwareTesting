@@ -1,0 +1,5 @@
+The cat sat on the mat.
+A dog barked at the mailman.
+My neighbour has two cats and a parrot.
+Nothing to see here.
+Concatenate the strings first.
